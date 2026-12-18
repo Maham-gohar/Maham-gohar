@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there, I'm Maham Gohar 👋
 
-<!--
-**Maham-gohar/Maham-gohar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 1st-semester **BS Computer Science** student building my foundation in programming and problem-solving.
 
-Here are some ideas to get you started:
+### What I'm Currently Learning
+* **Languages:** C, C++, Python (Basics)
+* **Core Concepts:** Conditionals (`if-else`, nested statements), Loops (`for`, `while`, `do-while`), Arrays, and Pointers.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Goals
+* Master programming fundamentals and data structures.
+* Maintain a consistent coding habit by documenting my university lab tasks and practice problems here.
+
+### Connect With Me
+* **LinkedIn:** [Connect on LinkedIn](https://www.linkedin.com/in/maham-gohar-704b14447/)
